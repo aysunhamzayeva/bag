@@ -1,0 +1,28 @@
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+.section-head {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+.section-head h1{
+    font: 600 42px arial;
+    color: black;
+
+}
+.section-head p {
+    font: 500 19px arial;
+    margin: 20px 0 40px 0;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card-1 {
+    display: flex;
+   justify-content: space-between;
+}
